@@ -1,0 +1,24 @@
+# Entrega dos livros — Patrícia Alencar (Cloudflare Worker + R2)
+# NÃO colocar nenhum segredo neste arquivo.
+# A chave restrita da Stripe é configurada como segredo do Worker:
+#   wrangler secret put STRIPE_RESTRICTED_KEY
+# (ver README.md — o valor do segredo nunca vai para arquivo nem para relatório)
+
+name = "entrega-patricia-alencar"
+main = "src/index.js"
+compatibility_date = "2026-12-06"
+
+# O deploy atual (versão c7aea321, 2026-12-06) foi publicado SEM este binding
+# porque o R2 ainda não está habilitado na conta (código 10042 — habilitar
+# no painel da Cloudflare). Assim que o R2 for habilitado, rode
+# scripts/deploy.sh: ele cria o bucket, sobe os arquivos e republica
+# com o binding ativo. Até lá, /download recusa fechado (sem arquivos).
+[[r2_buckets]]
+binding = "ENTREGA_R2"
+bucket_name = "entrega-livros"
+
+# Controle de downloads: cada arquivo só pode ser baixado UMA vez por compra.
+# A chave é "<session_id>:<ebook|audio>" — criada 2026-12-06.
+[[kv_namespaces]]
+binding = "ENTREGA_DOWNLOADS"
+id = "302c39042766432aa20327254b1e2fd3"
