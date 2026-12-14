@@ -84,6 +84,118 @@ const PRODUCTS = {
       },
     ],
   },
+  // PRESENTE — Contribuição mensal de R$ 25 ao Bíblia Viva Online
+  // (produto "Apoio à Bíblia Viva", link Semeador): ganha o 8.810 Promessas.
+  price_1UbrxOB8DZrEwQF0WVLCF4Hl: {
+    id: "promessas",
+    title: "8.810 Promessas — Renove sua mente e prospere",
+    subtitle: "Presente pela sua contribuição 💛",
+    price: "Presente — contribuição de R$ 25/mês",
+    blurb:
+      "Muito obrigada por apoiar o Bíblia Viva Online! Como forma de gratidão pela sua contribuição, aqui está o seu presente: o livro digital + o audiolivro completo em 12 episódios (cerca de 1h20) narrado pela autora, na voz de Patrícia Alencar. O audiolivro baixa em um único arquivo ZIP com todos os episódios.",
+    thanks:
+      "<strong>Contribuição confirmada.</strong> Obrigada por semear neste projeto! Que Deus abençoe grandemente a sua vida e a sua família.",
+    files: [
+      {
+        key: "ebook",
+        label: "Baixar o livro digital (PDF)",
+        objectKey: "promessas/8810-Promessas-Livro-Digital.pdf",
+        filename: "8810-Promessas-Livro-Digital.pdf",
+        contentType: "application/pdf",
+      },
+      {
+        key: "audio",
+        label: "Baixar o audiolivro (ZIP · 12 episódios · ~1h20)",
+        objectKey: "promessas/8810-Promessas-Audiolivro-12-episodios.zip",
+        filename: "8810-Promessas-Audiolivro-12-episodios.zip",
+        contentType: "application/zip",
+      },
+    ],
+  },
+  // PRESENTE — Contribuição mensal de R$ 50 ao Bíblia Viva Online
+  // (produto "Apoio à Bíblia Viva", link Mantenedor): ganha o 8.810 Promessas.
+  price_1UbrxBB8DZrEwQF0RBNEfiji: {
+    id: "promessas",
+    title: "8.810 Promessas — Renove sua mente e prospere",
+    subtitle: "Presente pela sua contribuição 💛",
+    price: "Presente — contribuição de R$ 50/mês",
+    blurb:
+      "Muito obrigada por apoiar o Bíblia Viva Online! Como forma de gratidão pela sua contribuição, aqui está o seu presente: o livro digital + o audiolivro completo em 12 episódios (cerca de 1h20) narrado pela autora, na voz de Patrícia Alencar. O audiolivro baixa em um único arquivo ZIP com todos os episódios.",
+    thanks:
+      "<strong>Contribuição confirmada.</strong> Obrigada por semear neste projeto! Que Deus abençoe grandemente a sua vida e a sua família.",
+    files: [
+      {
+        key: "ebook",
+        label: "Baixar o livro digital (PDF)",
+        objectKey: "promessas/8810-Promessas-Livro-Digital.pdf",
+        filename: "8810-Promessas-Livro-Digital.pdf",
+        contentType: "application/pdf",
+      },
+      {
+        key: "audio",
+        label: "Baixar o audiolivro (ZIP · 12 episódios · ~1h20)",
+        objectKey: "promessas/8810-Promessas-Audiolivro-12-episodios.zip",
+        filename: "8810-Promessas-Audiolivro-12-episodios.zip",
+        contentType: "application/zip",
+      },
+    ],
+  },
+  // PRESENTE — Contribuição ÚNICA de R$ 25 ao Bíblia Viva Online
+  // (link donate.stripe.com/6oUfZgew79PH5xZ7QWawo0k): ganha o 8.810 Promessas.
+  price_1Ubrx4B8DZrEwQF0Aeq3dLGL: {
+    id: "promessas",
+    title: "8.810 Promessas — Renove sua mente e prospere",
+    subtitle: "Presente pela sua contribuição 💛",
+    price: "Presente — contribuição única de R$ 25",
+    blurb:
+      "Muito obrigada por apoiar o Bíblia Viva Online! Como forma de gratidão pela sua contribuição, aqui está o seu presente: o livro digital + o audiolivro completo em 12 episódios (cerca de 1h20) narrado pela autora, na voz de Patrícia Alencar. O audiolivro baixa em um único arquivo ZIP com todos os episódios.",
+    thanks:
+      "<strong>Contribuição confirmada.</strong> Obrigada por semear neste projeto! Que Deus abençoe grandemente a sua vida e a sua família.",
+    files: [
+      {
+        key: "ebook",
+        label: "Baixar o livro digital (PDF)",
+        objectKey: "promessas/8810-Promessas-Livro-Digital.pdf",
+        filename: "8810-Promessas-Livro-Digital.pdf",
+        contentType: "application/pdf",
+      },
+      {
+        key: "audio",
+        label: "Baixar o audiolivro (ZIP · 12 episódios · ~1h20)",
+        objectKey: "promessas/8810-Promessas-Audiolivro-12-episodios.zip",
+        filename: "8810-Promessas-Audiolivro-12-episodios.zip",
+        contentType: "application/zip",
+      },
+    ],
+  },
+  // PRESENTE — Contribuição ÚNICA de R$ 50 ao Bíblia Viva Online
+  // (link donate.stripe.com/fZu9AS0FhaTL2lN6MSawo0j): ganha o 8.810 Promessas.
+  price_1UbrwxB8DZrEwQF032rIXUzN: {
+    id: "promessas",
+    title: "8.810 Promessas — Renove sua mente e prospere",
+    subtitle: "Presente pela sua contribuição 💛",
+    price: "Presente — contribuição única de R$ 50",
+    blurb:
+      "Muito obrigada por apoiar o Bíblia Viva Online! Como forma de gratidão pela sua contribuição, aqui está o seu presente: o livro digital + o audiolivro completo em 12 episódios (cerca de 1h20) narrado pela autora, na voz de Patrícia Alencar. O audiolivro baixa em um único arquivo ZIP com todos os episódios.",
+    thanks:
+      "<strong>Contribuição confirmada.</strong> Obrigada por semear neste projeto! Que Deus abençoe grandemente a sua vida e a sua família.",
+    files: [
+      {
+        key: "ebook",
+        label: "Baixar o livro digital (PDF)",
+        objectKey: "promessas/8810-Promessas-Livro-Digital.pdf",
+        filename: "8810-Promessas-Livro-Digital.pdf",
+        contentType: "application/pdf",
+      },
+      {
+        key: "audio",
+        label: "Baixar o audiolivro (ZIP · 12 episódios · ~1h20)",
+        objectKey: "promessas/8810-Promessas-Audiolivro-12-episodios.zip",
+        filename: "8810-Promessas-Audiolivro-12-episodios.zip",
+        contentType: "application/zip",
+      },
+    ],
+  },
 };
 
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
@@ -245,7 +357,7 @@ function successPage(product, sessionId, email) {
      <p>${escapeHtml(product.subtitle)}</p>
      <p class="price">${escapeHtml(product.price)}</p>
      <p>${escapeHtml(product.blurb)}</p>
-     <p><strong>Compra confirmada.</strong> Obrigada por comprar nossos produtos! Que Deus abençoe grandemente a sua vida e a sua família.</p>
+     <p>${product.thanks || "<strong>Compra confirmada.</strong> Obrigada por comprar nossos produtos! Que Deus abençoe grandemente a sua vida e a sua família."}</p>
      <p>Seus arquivos estão liberados abaixo:</p>
      ${buttons}
      <p class="note">Cada arquivo pode ser baixado uma única vez. Guarde bem os arquivos depois de baixar.</p>`
@@ -299,9 +411,66 @@ async function handleDownload(env, url) {
   });
 }
 
+// Entrega do audiolivro para compradores da Hotmart.
+// A Hotmart só aceita PDF no conteúdo do eBook, então o audiolivro é
+// entregue por um PDF extra com um link pessoal impossível de adivinhar:
+//   GET /h/<token>/audiolivro
+// O mapeamento token -> arquivo fica no segredo HOTMART_AUDIO_LINKS
+// (JSON) do Worker, FORA do código-fonte, para o espelho público do
+// repositório nunca expor os links:
+//   { "<token>": { "objectKey": "...", "filename": "...", "contentType": "..." } }
+// Token desconhecido ou objeto ausente = 404 (falha fechada).
+async function handleHotmartAudio(request, env, token) {
+  if (!env.ENTREGA_R2) {
+    console.log("handleHotmartAudio: binding ENTREGA_R2 ausente");
+    return new Response("Não encontrado", { status: 404 });
+  }
+  let links = {};
+  try {
+    links = JSON.parse(env.HOTMART_AUDIO_LINKS || "{}");
+  } catch {
+    console.log("handleHotmartAudio: HOTMART_AUDIO_LINKS inválido");
+    return new Response("Não encontrado", { status: 404 });
+  }
+  const item = links[token];
+  if (!item || !item.objectKey) {
+    return new Response("Não encontrado", { status: 404 });
+  }
+  const headers = {
+    "content-type": item.contentType || "application/octet-stream",
+    "content-disposition": `attachment; filename="${item.filename || "audiolivro"}"`,
+    "cache-control": "no-store, private",
+    "x-content-type-options": "nosniff",
+  };
+  if (request.method === "HEAD") {
+    const head = await env.ENTREGA_R2.head(item.objectKey);
+    if (!head) {
+      console.log("handleHotmartAudio: objeto ausente no R2", item.objectKey);
+      return new Response("Não encontrado", { status: 404 });
+    }
+    headers["content-length"] = String(head.size);
+    return new Response(null, { headers });
+  }
+  const object = await env.ENTREGA_R2.get(item.objectKey);
+  if (!object) {
+    console.log("handleHotmartAudio: objeto ausente no R2", item.objectKey);
+    return new Response("Não encontrado", { status: 404 });
+  }
+  headers["content-length"] = String(object.size);
+  return new Response(object.body, { headers });
+}
+
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
+
+    const hotmartMatch = url.pathname.match(/^\/h\/([A-Za-z0-9]{16,128})\/audiolivro$/);
+    if (hotmartMatch) {
+      if (request.method !== "GET" && request.method !== "HEAD") {
+        return new Response("Método não permitido", { status: 405 });
+      }
+      return handleHotmartAudio(request, env, hotmartMatch[1]);
+    }
 
     if (url.pathname === "/" || url.pathname === "") {
       return page(
