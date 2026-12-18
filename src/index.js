@@ -84,6 +84,31 @@ const PRODUCTS = {
       },
     ],
   },
+  // Se Transforme e Construa — Inteligência Emocional — Livro Digital + Audiolivro — R$ 67,90
+  price_1UnylNB8DZrEwQF0ZqEGkBp1: {
+    id: "se-transforme",
+    title: "Se Transforme e Construa — Inteligência Emocional",
+    subtitle: "Livro Digital + Audiolivro",
+    price: "R$ 67,90",
+    blurb:
+      "Livro digital (153 páginas) + audiolivro completo (3h43min) narrado pela autora, na voz de Patrícia Alencar. O audiolivro baixa em um único arquivo ZIP com as 16 partes.",
+    files: [
+      {
+        key: "ebook",
+        label: "Baixar o livro digital (PDF)",
+        objectKey: "se-transforme/Se-Transforme-e-Construa-Livro-Digital.pdf",
+        filename: "Se-Transforme-e-Construa-Livro-Digital.pdf",
+        contentType: "application/pdf",
+      },
+      {
+        key: "audio",
+        label: "Baixar o audiolivro (ZIP · 16 partes · ~3h44)",
+        objectKey: "se-transforme/Se-Transforme-e-Construa-Audiolivro.zip",
+        filename: "Se-Transforme-e-Construa-Audiolivro.zip",
+        contentType: "application/zip",
+      },
+    ],
+  },
   // PRESENTE — Contribuição mensal de R$ 25 ao Bíblia Viva Online
   // (produto "Apoio à Bíblia Viva", link Semeador): ganha o 8.810 Promessas.
   price_1UbrxOB8DZrEwQF0WVLCF4Hl: {
